@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Holographic Keyboard",
+    "original_price_cny": 350,
+    "description": "Laser projection keyboard for any surface.",
+    "category": "smart-gadget"
+  },
+  {
+    "name": "Levitating Plant Pot",
+    "original_price_cny": 280,
+    "description": "Magnetic levitation technology for decorative plants.",
+    "category": "home-tech"
+  },
+  {
+    "name": "Retro Game Console",
+    "original_price_cny": 300,
+    "description": "Handheld console with 5000+ classic games.",
+    "category": "gaming"
+  }
+]
